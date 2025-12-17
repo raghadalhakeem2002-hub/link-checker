@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Link Checker | Cybersecurity</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Language Switch -->
+    <div class="lang-switch">
+        <button onclick="setLang('ar')">عربي</button>
+        <button onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ================= ARABIC ================= -->
+    <div id="ar" class="lang active">
+        <h1>🛡️ فحص الروابط المشبوهة</h1>
+        <p class="subtitle">مشروع الأمن السيبراني – الهندسة الاجتماعية</p>
+
+        <h2>🎯 الهدف</h2>
+        <p>
+            يهدف هذا الموقع إلى مساعدة المستخدمين على التحقق من أمان الروابط
+            قبل فتحها لتجنّب هجمات التصيّد والبرمجيات الخبيثة.
+        </p>
+
+        <h2>🔍 مواقع فحص الروابط</h2>
+        <table>
+            <tr><th>الموقع</th><th>الوصف</th><th>الرابط</th></tr>
+            <tr><td>VirusTotal</td><td>فحص شامل باستخدام عدة محركات</td><td><a href="https://www.virustotal.com" target="_blank">زيارة</a></td></tr>
+            <tr><td>Google Safe Browsing</td><td>التحقق من أمان المواقع</td><td><a href="https://transparencyreport.google.com/safe-browsing" target="_blank">زيارة</a></td></tr>
+            <tr><td>CheckPhish</td><td>كشف روابط التصيّد</td><td><a href="https://checkphish.bolster.ai" target="_blank">زيارة</a></td></tr>
+            <tr><td>URLVoid</td><td>تحليل سمعة الدومين</td><td><a href="https://www.urlvoid.com" target="_blank">زيارة</a></td></tr>
+            <tr><td>تبيّن 🇸🇦</td><td>موقع سعودي لفحص الروابط</td><td><a href="https://tabayyun.com.sa" target="_blank">زيارة</a></td></tr>
+        </table>
+
+        <h2>🧪 خطوات فحص الرابط</h2>
+        <ol>
+            <li>لا تضغط على الرابط مباشرة</li>
+            <li>انسخ الرابط</li>
+            <li>افحصه باستخدام أحد المواقع</li>
+            <li>اقرأ نتيجة التحليل</li>
+            <li>إذا ظهر تحذير → لا تفتح الرابط</li>
+        </ol>
+    </div>
+
+    <!-- ================= ENGLISH ================= -->
+    <div id="en" class="lang">
+        <h1>🛡️ Suspicious Link Checker</h1>
+        <p class="subtitle">Cybersecurity Project – Social Engineering</p>
+
+        <h2>🎯 Purpose</h2>
+        <p>
+            This website helps users verify the safety of links before opening them
+            to avoid phishing attacks and malware.
+        </p>
+
+        <h2>🔍 Link Checking Tools</h2>
+        <table>
+            <tr><th>Tool</th><th>Description</th><th>Link</th></tr>
+            <tr><td>VirusTotal</td><td>Multi-engine link scanning</td><td><a href="https://www.virustotal.com" target="_blank">Visit</a></td></tr>
+            <tr><td>Google Safe Browsing</td><td>Website reputation check</td><td><a href="https://transparencyreport.google.com/safe-browsing" target="_blank">Visit</a></td></tr>
+            <tr><td>CheckPhish</td><td>Detect phishing websites</td><td><a href="https://checkphish.bolster.ai" target="_blank">Visit</a></td></tr>
+            <tr><td>URLVoid</td><td>Domain reputation analysis</td><td><a href="https://www.urlvoid.com" target="_blank">Visit</a></td></tr>
+            <tr><td>Tabayyun 🇸🇦</td><td>Saudi verification platform</td><td><a href="https://tabayyun.com.sa" target="_blank">Visit</a></td></tr>
+        </table>
+    </div>
+
+    <!-- ================= TEAM ================= -->
+    <section class="team">
+        <h2>👩‍💻 Team & Contact</h2>
+
+        <div class="member">
+            <h3>رغد الحكيم</h3>
+            <p>Cybersecurity Student</p>
+            <div class="links">
+                <a href="https://www.linkedin.com/in/raghad-al-hakeem-523385381" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://x.com/raghadalhakeem" target="_blank">
+                    <i class="fab fa-x-twitter"></i> X (Twitter)
+                </a>
+            </div>
+        </div>
+
+        <div class="member">
+            <h3>جود الشويش</h3>
+            <p>Cybersecurity Student</p>
+            <div class="links">
+                <a href="https://sa.linkedin.com/in/joud-alshowaish-0a3431341" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Prepared by: Raghad Al-Hakeem</p>
+        <p>Cybersecurity – Social Engineering</p>
+        <p>
+            Course Instructor: <strong>Rawia M. Bin Sheha</strong><br>
+            (Cybersecurity Course Instructor)
+        </p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

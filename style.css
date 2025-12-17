@@ -1,0 +1,111 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #0f766e, #1e40af);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    color: #0f766e;
+}
+
+.subtitle {
+    text-align: center;
+    color: #1e40af;
+    font-weight: bold;
+}
+
+h2 {
+    color: #065f46;
+    border-right: 5px solid #1e40af;
+    padding-right: 10px;
+    margin-top: 30px;
+}
+
+.lang-switch {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.lang-switch button {
+    background: #1e40af;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #0f766e;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.lang {
+    display: none;
+}
+
+.lang.active {
+    display: block;
+}
+
+/* TEAM */
+.team {
+    margin-top: 40px;
+    padding: 25px;
+    background: #f0fdfa;
+    border-radius: 12px;
+}
+
+.member {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 10px 0 0;
+    padding: 8px 16px;
+    background: #1e40af;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.links a:hover {
+    background: #0f766e;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #555;
+}
